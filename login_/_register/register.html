@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FrameStreams - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1db9a0",
+              "background-light": "#f6f8f8",
+              "background-dark": "#0B1120",
+            },
+            fontFamily: {
+              "display": ["Poppins", "sans-serif"],
+              "body": ["Roboto", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Roboto', 'Noto Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden font-body text-white" style='font-family: "Roboto", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex min-h-screen flex-1">
+<div class="flex flex-1 flex-col lg:flex-row">
+<!-- Left Panel -->
+<div class="relative flex flex-1 basis-1/2 flex-col items-center justify-center bg-background-dark p-8 lg:p-12">
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?q=80&amp;w=2787&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center opacity-10"></div>
+<div class="relative z-10 flex flex-col items-center text-center lg:items-start lg:text-left">
+<div class="flex items-center gap-3">
+<svg class="h-10 w-10 text-primary" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.34299 21.657C5.23432 22.2104 4 21.4323 4 20.157V3.84301C4 2.56771 5.23432 1.78963 6.34299 2.34301L20.343 10.5C21.401 11.0286 21.401 12.5714 20.343 13.1L6.34299 21.657Z"></path>
+</svg>
+<span class="text-4xl font-bold font-display" style='font-family: "Poppins", "Noto Sans", sans-serif;'>FrameStreams</span>
+</div>
+<h1 class="text-white/90 tracking-light text-[32px] font-bold leading-tight mt-6 font-display" style='font-family: "Poppins", "Noto Sans", sans-serif;'>Your Vision, Seamlessly Streamed.</h1>
+</div>
+</div>
+<!-- Right Panel -->
+<div class="flex flex-1 basis-1/2 flex-col justify-center bg-[#11182c] px-6 py-12 sm:px-10 lg:px-16">
+<div class="layout-content-container mx-auto flex w-full max-w-md flex-col flex-1 justify-center">
+<!-- Login/Register Toggle -->
+<div class="flex">
+<div class="flex h-12 flex-1 items-center justify-center rounded-lg bg-[#0B1120] p-1.5">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-primary has-[:checked]:text-[#0B1120] text-white text-sm font-medium leading-normal transition-colors duration-300">
+<span class="truncate">Login</span>
+<input checked="" class="invisible w-0" name="auth-toggle" type="radio" value="Login"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-primary has-[:checked]:text-[#0B1120] text-white text-sm font-medium leading-normal transition-colors duration-300">
+<span class="truncate">Register</span>
+<input class="invisible w-0" name="auth-toggle" type="radio" value="Register"/>
+</label>
+</div>
+</div>
+<h2 class="text-white tracking-light text-[28px] font-bold leading-tight text-left pb-3 pt-8 font-display" style='font-family: "Poppins", "Noto Sans", sans-serif;'>Welcome Back</h2>
+<form action="#" class="mt-4 space-y-6" method="POST">
+<!-- Email Field -->
+<div class="flex flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-white text-sm font-medium leading-normal pb-2 font-body">Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-white/20 bg-white/5 focus:border-primary h-12 placeholder:text-white/40 p-3 text-base font-normal leading-normal font-body" placeholder="Enter your email" type="email" value=""/>
+</label>
+</div>
+<!-- Password Field -->
+<div class="flex flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-white text-sm font-medium leading-normal pb-2 font-body">Password</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-white/20 bg-white/5 focus:border-primary h-12 placeholder:text-white/40 p-3 text-base font-normal leading-normal font-body" placeholder="Enter your password" type="password" value=""/>
+</label>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center">
+<input class="h-4 w-4 rounded border-white/30 bg-white/10 text-primary focus:ring-primary" id="remember-me" name="remember-me" type="checkbox"/>
+<label class="ml-2 block text-white/80 font-body" for="remember-me">Remember me</label>
+</div>
+<a class="font-medium text-primary hover:text-primary/80 transition-colors duration-200 font-body" href="#">Forgot password?</a>
+</div>
+<!-- Login Button -->
+<div>
+<button class="flex w-full items-center justify-center rounded-lg bg-primary px-4 py-3 text-base font-bold text-[#0B1120] transition-transform hover:scale-[1.02] active:scale-[0.98] font-display" style='font-family: "Poppins", "Noto Sans", sans-serif;' type="submit">Login</button>
+</div>
+</form>
+<div class="relative my-6">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-white/20"></div>
+</div>
+<div class="relative flex justify-center text-sm">
+<span class="bg-[#11182c] px-2 text-white/50 font-body">Or continue with</span>
+</div>
+</div>
+<!-- Social Login -->
+<div>
+<a class="flex w-full items-center justify-center gap-3 rounded-lg border border-white/20 bg-transparent px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/5" href="#">
+<svg class="h-5 w-5" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44.5 24.3H24.5V34.5H36.5C34.5 40.5 29.5 44.5 24.5 44.5C16.5 44.5 10.5 38.5 10.5 30.5C10.5 22.5 16.5 16.5 24.5 16.5C28.5 16.5 31.5 18.5 33.5 20.5L40.5 13.5C36.5 9.5 30.5 6.5 24.5 6.5C13.5 6.5 4.5 15.5 4.5 26.5C4.5 37.5 13.5 46.5 24.5 46.5C35.5 46.5 44.5 38.5 44.5 27.5C44.5 26.3 44.5 25.3 44.5 24.3Z" fill="#FFC107"></path><path d="M44.5 24.3H24.5V34.5H36.5C34.5 40.5 29.5 44.5 24.5 44.5C16.5 44.5 10.5 38.5 10.5 30.5C10.5 22.5 16.5 16.5 24.5 16.5C28.5 16.5 31.5 18.5 33.5 20.5L40.5 13.5C36.5 9.5 30.5 6.5 24.5 6.5C13.5 6.5 4.5 15.5 4.5 26.5C4.5 37.5 13.5 46.5 24.5 46.5C35.5 46.5 44.5 38.5 44.5 27.5C44.5 26.3 44.5 25.3 44.5 24.3Z" fill="url(#paint0_linear_2_3)"></path><path d="M6.5 26.5H42.5V34.5H6.5V26.5Z" fill="#4CAF50"></path><path d="M24.5 6.5C13.5 6.5 4.5 15.5 4.5 26.5C4.5 37.5 13.5 46.5 24.5 46.5C35.5 46.5 44.5 38.5 44.5 27.5C44.5 26.3 44.5 25.3 44.5 24.3L40.5 13.5C36.5 9.5 30.5 6.5 24.5 6.5Z" fill="#1976D2"></path><defs><lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_2_3" x1="24.5" x2="24.5" y1="6.5" y2="46.5"><stop stop-color="#FF3D00"></stop><stop offset="1" stop-color="#FF1744"></stop></lineargradient></defs>
+</svg>
+<span>Continue with Google</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

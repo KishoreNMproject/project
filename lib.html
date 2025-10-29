@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FrameStreams - Browse Videos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .font-display { font-family: 'Poppins', sans-serif; }
+      body { font-family: 'Roboto', sans-serif; }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-[#0B1120] text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col font-display group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-10 flex w-full justify-center px-4 md:px-10 lg:px-20 py-4 bg-[#0B1120]/80 backdrop-blur-lg border-b border-white/10">
+<div class="flex w-full max-w-7xl items-center justify-between">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-white">
+<div class="size-8 text-[#1DB9A0]">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M39.5563 34.1455V13.8546C39.5563 15.708 36.8773 17.3437 32.7927 18.3189C30.2914 18.916 27.263 19.2655 24 19.2655C20.737 19.2655 17.7086 18.916 15.2073 18.3189C11.1227 17.3437 8.44365 15.708 8.44365 13.8546V34.1455C8.44365 35.9988 11.1227 37.6346 15.2073 38.6098C17.7086 39.2069 20.737 39.5564 24 39.5564C27.263 39.5564 30.2914 39.2069 32.7927 38.6098C36.8773 37.6346 39.5563 35.9988 39.5563 34.1455Z"></path>
+<path clip-rule="evenodd" d="M10.4485 13.8519C10.4749 13.9271 10.6203 14.246 11.379 14.7361C12.298 15.3298 13.7492 15.9145 15.6717 16.3735C18.0007 16.9296 20.8712 17.2655 24 17.2655C27.1288 17.2655 29.9993 16.9296 32.3283 16.3735C34.2508 15.9145 35.702 15.3298 36.621 14.7361C37.3796 14.246 37.5251 13.9271 37.5515 13.8519C37.5287 13.7876 37.4333 13.5973 37.0635 13.2931C36.5266 12.8516 35.6288 12.3647 34.343 11.9175C31.79 11.0295 28.1333 10.4437 24 10.4437C19.8667 10.4437 16.2099 11.0295 13.657 11.9175C12.3712 12.3647 11.4734 12.8516 10.9365 13.2931C10.5667 13.5973 10.4713 13.7876 10.4485 13.8519ZM37.5563 18.7877C36.3176 19.3925 34.8502 19.8839 33.2571 20.2642C30.5836 20.9025 27.3973 21.2655 24 21.2655C20.6027 21.2655 17.4164 20.9025 14.7429 20.2642C13.1498 19.8839 11.6824 19.3925 10.4436 18.7877V34.1275C10.4515 34.1545 10.5427 34.4867 11.379 35.027C12.298 35.6207 13.7492 36.2054 15.6717 36.6644C18.0007 37.2205 20.8712 37.5564 24 37.5564C27.1288 37.5564 29.9993 37.2205 32.3283 36.6644C34.2508 36.2054 35.702 35.6207 36.621 35.027C37.4573 34.4867 37.5485 34.1546 37.5563 34.1275V18.7877ZM41.5563 13.8546V34.1455C41.5563 36.1078 40.158 37.5042 38.7915 38.3869C37.3498 39.3182 35.4192 40.0389 33.2571 40.5551C30.5836 41.1934 27.3973 41.5564 24 41.5564C20.6027 41.5564 17.4164 41.1934 14.7429 40.5551C12.5808 40.0389 10.6502 39.3182 9.20848 38.3869C7.84205 37.5042 6.44365 36.1078 6.44365 34.1455L6.44365 13.8546C6.44365 12.2684 7.37223 11.0454 8.39581 10.2036C9.43325 9.3505 10.8137 8.67141 12.343 8.13948C15.4203 7.06909 19.5418 6.44366 24 6.44366C28.4582 6.44366 32.5797 7.06909 35.657 8.13948C37.1863 8.67141 38.5667 9.3505 39.6042 10.2036C40.6278 11.0454 41.5563 12.2684 41.5563 13.8546Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-tight">FrameStreams</h2>
+</div>
+</div>
+<div class="flex-1 px-8 lg:px-16">
+<label class="flex flex-col w-full !h-10">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-white/10">
+<div class="text-white/70 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-white focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-white/50 px-4 pl-2 text-base font-normal leading-normal" placeholder="Search for videos..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-[#1DB9A0] text-[#0B1120] text-sm font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Upload</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-white/10 text-white gap-2 text-sm font-bold leading-normal min-w-0 px-2.5 hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9g8gn2P2hD_aYvOqN4DBOADj20NhEKbNrp9rnUY_HwPQLLp_ed_ztUAnRWdeDhbVV3H-qRhb8oFDzc--UhsmdcqeLQ-gvlfUTJTosES28A91mkrS3wweqwnkm3fu0v4uN1dxBrcsj5h4Lm3xdWhVy5u6Q9iEfxWBwd71MHpZczN2z6A2yKreBopblU7Moh5fjkTpRJwrDY9vfRW3nI9JjP6j9-f6GSCn-E9zD9bPhmSzIbBcWoXXvVibDX7FfedkmShRDUJZKF6A");'></div>
+</div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-5 px-4 md:px-10 lg:px-20">
+<div class="layout-content-container flex flex-col w-full max-w-7xl flex-1">
+<div class="flex gap-3 p-3 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#1DB9A0] px-5 text-sm font-medium leading-normal text-[#0B1120] transition-colors">All</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white/10 px-5 text-sm font-medium leading-normal text-white hover:bg-white/20 transition-colors">Education</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white/10 px-5 text-sm font-medium leading-normal text-white hover:bg-white/20 transition-colors">Entertainment</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white/10 px-5 text-sm font-medium leading-normal text-white hover:bg-white/20 transition-colors">Gaming</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white/10 px-5 text-sm font-medium leading-normal text-white hover:bg-white/20 transition-colors">Music</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white/10 px-5 text-sm font-medium leading-normal text-white hover:bg-white/20 transition-colors">Technology</button>
+</div>
+<div class="grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-6 p-4">
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="A scientist looking through a microscope in a dark lab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADKq7jT4cLVLlKXuQllh65tcqBmkiA_5U_XhbHqzCGXBX7Y-bPKRcGZoKgHe4HgvHhz0WdnCidd2lt_xGjy1-K5tWbWnALH5T_lq7YUP5tfnkEHx8KUwk_-ENBDuM9_TCoUgziMDeFadIAo3ftyepRWb8rR6Rd9Palodt6NAMZ_cx2UbJIzXO44671MIhBEvxRCFXeMeUVy_w8qBzDllh812YblNbWQN7ycY801BRyS-F-W7ykJQbHlrniVX8Wsfpe2LILEqeuW50"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">12:35</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">Introduction to Quantum Physics</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Science Channel - 1.2M views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Freshly baked sourdough bread on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1WfInUEbm7RsolrrCFSgSKueISqI0DwUZdQ2Iciyr-nPF_U4Ug9exB0TiKlcBcXWlKHv8q4x5yZqZzrOgn6ZrRMh_QlEyCDEPOpJeGFS_E9OJK2V5L31ZTnFyz4dXMAM7olGy4JMeJG0UREm0V4twyE29uZW-taxCE3cvzRfuyde4gvo0jKoGl4M4k08_fPEXkY9rB3xtXOGdypVw86zPwKM0TJHpYVdA4yNhDgWJItIuSu067LVrlTdm1HLbalLXljL5JSJF938"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">24:10</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">How to Bake the Perfect Sourdough</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Baker's Dozen - 800K views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Aerial drone shot of a majestic mountain range and a lake in the Alps" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdr6mAWMa-whCGz6MGlMTwP7QKzeU1XAm-HSv2iGsXBctfYnsl7ujkrdKJkkd5Elqi1NlEVNKT773J399QLE_s5DsKKrQ1sxXGBCNLL-BCqy4a7kZPN6prM_c3C7YOfjJgwELef4MrzaHCsbWlo-p07D2tuVa8Ul8XEbn6_mI0uORgB3ry2432K3sfc5KJRJgkOHBGFJpF125I0AVo61WD3umgA-5lh30EmqgV7x-H2nDiFnruXc4WZkZ-4nLAMXB2lrt6DVa65vM"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">08:42</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">Exploring the Alps: A Drone Story</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">DroneAdventures - 3.1M views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="A person drawing on a digital tablet with a stylus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-DJbqnONUSi8oUt_1NLdPZf7rQv7EdrdaO_KPWuBbgXuU02iK09co9LQpxTD9jD670zNcEM87IXeFp_sUbfnUxBfZdHkc5xP-x5nMP9gw0dMtmHm0ISmpFMIPyXergF9pYAaZVAzML9xsAmnePbOG2EbfTyNODIOab_ubERx5Pv2dGHym9zDyE0ea4UazuVZHy8JDcEKafqh7F8Dv0znXpcX0A5sljK0keaUONMHUrtE-ocwl5Jo0LPeS1XGP-Uc4rvXB8Rgxno4"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">45:15</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">Digital Art for Beginners</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">ArtSpace - 550K views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Abstract visualization of an artificial intelligence network" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk4o-oIuy7-iWFks2e8-4GNFWetBS9pUKLYTYV-TC1qC8r2jg4b1yBTA7R_N4adKOSv8QKVI56DODuhBSLf-G6TWMTBBQoVwx-RiM6sUkbAHQPR6tVUKYI_Unumn7tvgEocWULaX4kIehadrt7HUSFPDyH_PJSQYb3TxTPRteOB0Xl0N-VpWsllDoaYxDZSiEwQK35Ijd3ml0_Hje9t5xUi1H2pRZG1f7mCBxQ3EgpY4neLafGlp3Ktf42Ku7CnfzhlQAO6iTSnHQ"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">32:50</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">The Future of Artificial Intelligence</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">TechForward - 2.5M views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Close-up of hands playing an acoustic guitar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcDD5cX6lJWl2a5UxK6_yZJpX_-BWSxdA_Jrfb97FuZi2Qw56s_gyXcaG-znmJV9n7Cb8DNFazBDuHSNx4hF_igZ9Bd3Bo5zzk1KaVKAFjxkh3LGEQfdKplVhpxku8ScXE9cd9nJem6DdJAIKFZO3wjSz_G4QcUsaUTDUVbnxe3E0aYdWln5B3MpfX7vJKVPLFT5GsniUtldssmfMId1gfBC68Zt5SRZa4Tjkhir7_4V90axIxeN5abLua0dTicwaxTnTxnJPwQ4A"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">04:22</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">Acoustic Guitar Session</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">MusicVibes - 950K views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Lines of JavaScript code on a dark computer screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO96kIgzJX_2MjNE-gufi4Q3Q8WKNORv0mNnPtCHWjIkv6E3av3TPjr3QwMaH30JD68b7PlEBTkCXYdGnjyjYViSDTLCD78hlQp4y3Yb5ZjNTQ6nTNoJC2g-ZdVEk734vevTY0oPaZs1gciZYXyg-HShFTWtIYvj7zW-AgLoKHsXBrR0vMo6cOr7cjBbP20w3PkUMzdsj02kL0_TzX2UHSvyLQIsshBywAMpQzW25nDHGQzxemiHYe_AgQTrHnr5wiy2Jvl61F3h4"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">55:00</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">Advanced JavaScript Techniques</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">CodePro - 1.8M views</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden relative transition-transform duration-300 group-hover:scale-105">
+<img class="w-full h-full object-cover" data-alt="Hands planting a small seedling in a garden plot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt8Cy0-8Gx2ODdD2mQS8kKzLE70cGuw9kQKXE1uLRtR1SYPTptUyG_3SZnsq85b0awjcvTO_9zGn0ByuACpAVlG0hiHHXtWzzu1UhY-Cv1yEw7grdCSBLvP1M44-zfIhahg14ngXe6RTrz0RvZWODT2Y0Y7kPqEYqb0BqDPMHWLxSSGGN-TiHPrDuy3RLR-G3vZf4ch6I9d9XzMwHH1IJVXsDFHuwXk-owALweQqY-S_Icf733gVUL5swLmXFHWgv9O8EDoNsODgA"/>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs font-bold px-2 py-1 rounded">18:30</div>
+</div>
+<div>
+<h3 class="text-white text-base font-medium leading-normal font-display">Gardening 101: Starting Your First Plot</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">GreenThumb - 400K views</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
