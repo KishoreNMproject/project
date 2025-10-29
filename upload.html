@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FrameStreams - Upload Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#15e5c2",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#11211f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-[#11221f] dark group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                    <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#244741] px-4 sm:px-6 md:px-10 py-3">
+                        <div class="flex items-center gap-4 text-white">
+                            <div class="size-6 text-primary">
+                                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M39.5563 34.1455V13.8546C39.5563 15.708 36.8773 17.3437 32.7927 18.3189C30.2914 18.916 27.263 19.2655 24 19.2655C20.737 19.2655 17.7086 18.916 15.2073 18.3189C11.1227 17.3437 8.44365 15.708 8.44365 13.8546V34.1455C8.44365 35.9988 11.1227 37.6346 15.2073 38.6098C17.7086 39.2069 20.737 39.5564 24 39.5564C27.263 39.5564 30.2914 39.2069 32.7927 38.6098C36.8773 37.6346 39.5563 35.9988 39.5563 34.1455Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M10.4485 13.8519C10.4749 13.9271 10.6203 14.246 11.379 14.7361C12.298 15.3298 13.7492 15.9145 15.6717 16.3735C18.0007 16.9296 20.8712 17.2655 24 17.2655C27.1288 17.2655 29.9993 16.9296 32.3283 16.3735C34.2508 15.9145 35.702 15.3298 36.621 14.7361C37.3796 14.246 37.5251 13.9271 37.5515 13.8519C37.5287 13.7876 37.4333 13.5973 37.0635 13.2931C36.5266 12.8516 35.6288 12.3647 34.343 11.9175C31.79 11.0295 28.1333 10.4437 24 10.4437C19.8667 10.4437 16.2099 11.0295 13.657 11.9175C12.3712 12.3647 11.4734 12.8516 10.9365 13.2931C10.5667 13.5973 10.4713 13.7876 10.4485 13.8519ZM37.5563 18.7877C36.3176 19.3925 34.8502 19.8839 33.2571 20.2642C30.5836 20.9025 27.3973 21.2655 24 21.2655C20.6027 21.2655 17.4164 20.9025 14.7429 20.2642C13.1498 19.8839 11.6824 19.3925 10.4436 18.7877V34.1275C10.4515 34.1545 10.5427 34.4867 11.379 35.027C12.298 35.6207 13.7492 36.2054 15.6717 36.6644C18.0007 37.2205 20.8712 37.5564 24 37.5564C27.1288 37.5564 29.9993 37.2205 32.3283 36.6644C34.2508 36.2054 35.702 35.6207 36.621 35.027C37.4573 34.4867 37.5485 34.1546 37.5563 34.1275V18.7877ZM41.5563 13.8546V34.1455C41.5563 36.1078 40.158 37.5042 38.7915 38.3869C37.3498 39.3182 35.4192 40.0389 33.2571 40.5551C30.5836 41.1934 27.3973 41.5564 24 41.5564C20.6027 41.5564 17.4164 41.1934 14.7429 40.5551C12.5808 40.0389 10.6502 39.3182 9.20848 38.3869C7.84205 37.5042 6.44365 36.1078 6.44365 34.1455L6.44365 13.8546C6.44365 12.2684 7.37223 11.0454 8.39581 10.2036C9.43325 9.3505 10.8137 8.67141 12.343 8.13948C15.4203 7.06909 19.5418 6.44366 24 6.44366C28.4582 6.44366 32.5797 7.06909 35.657 8.13948C37.1863 8.67141 38.5667 9.3505 39.6042 10.2036C40.6278 11.0454 41.5563 12.2684 41.5563 13.8546Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+                            </div>
+                            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">FrameStreams</h2>
+                        </div>
+                        <div class="flex flex-1 justify-end items-center gap-6 sm:gap-8">
+                            <div class="hidden md:flex items-center gap-9">
+                                <a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Dashboard</a>
+                                <a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">My Videos</a>
+                                <a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Analytics</a>
+                                <a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Settings</a>
+                            </div>
+                            <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#11221f] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-80 transition-opacity">
+<span class="truncate">Upload Video</span>
+</button>
+                            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtmITC6_qGGnVCO-xr0SG5S0_LpSku_-BxYCw3nz5-voex7JcmvS1fDbcVSD71szp5soUvJ6Mw0BBI3-_GFgZj7OglpDDPU0tm4DDRlApS9cnQ6jXCxu-rbyXIAveKPW7FuxYvfQdqwchA7XuP24wwZH6bAPGhDrQFzTD5hrFIowkqyuxQnS7bAjOHGy8g46hVL164qDRFbExUQOYsDkBYkuZxbuXfzSgkncTm60RnOHYHMdjvWUeLETXGD5thGKgnHlNYRzDka3M");'></div>
+                        </div>
+                    </header>
+                    <main class="flex flex-col gap-10 mt-8">
+                        <div class="flex flex-wrap justify-between gap-3 p-4">
+                            <div class="flex min-w-72 flex-col gap-3">
+                                <p class="text-white text-4xl font-black leading-tight tracking-[-0.033em]">Uploads</p>
+                                <p class="text-[#92c8bf] text-base font-normal leading-normal">Manage and upload your video content.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col p-4">
+                            <div class="flex flex-col items-center gap-6 rounded-lg border-2 border-dashed border-[#33665d] px-6 py-14 hover:border-primary transition-colors">
+                                <span class="material-symbols-outlined text-primary text-5xl">cloud_upload</span>
+                                <div class="flex max-w-[480px] flex-col items-center gap-2">
+                                    <p class="text-white text-lg font-bold leading-tight tracking-[-0.015em] max-w-[480px] text-center">Upload Your Next Video</p>
+                                    <p class="text-white text-sm font-normal leading-normal max-w-[480px] text-center">Drag &amp; drop files here or browse your computer.</p>
+                                </div>
+                                <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#244741] text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-[#11221f] transition-colors">
+<span class="truncate">Select Files</span>
+</button>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-6">
+                            <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 border-b border-[#244741]">Uploads in Progress</h2>
+                            <div class="flex flex-col gap-6 p-4">
+                                <div class="flex flex-col gap-3">
+                                    <div class="flex gap-6 justify-between items-center">
+                                        <p class="text-white text-base font-medium leading-normal">cinematic_drone_shot.mp4 (1.2 GB)</p>
+                                        <div class="flex items-center gap-4">
+                                            <p class="text-white text-sm font-normal leading-normal">65%</p>
+                                            <button class="text-[#92c8bf] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-xl">cancel</span>
+</button>
+                                        </div>
+                                    </div>
+                                    <div class="rounded-lg bg-[#33665d] overflow-hidden">
+                                        <div class="h-2 rounded-lg bg-primary" style="width: 65%;"></div>
+                                    </div>
+                                    <p class="text-[#92c8bf] text-sm font-normal leading-normal">Est. 2 minutes remaining @ 10.5 MB/s</p>
+                                </div>
+                                <div class="flex flex-col gap-3">
+                                    <div class="flex gap-6 justify-between items-center">
+                                        <p class="text-white text-base font-medium leading-normal">final_cut_v2.mov (850 MB)</p>
+                                        <div class="flex items-center gap-4">
+                                            <p class="text-white text-sm font-normal leading-normal">32%</p>
+                                            <button class="text-[#92c8bf] hover:text-white transition-colors">
+<span class="material-symbols-outlined text-xl">cancel</span>
+</button>
+                                        </div>
+                                    </div>
+                                    <div class="rounded-lg bg-[#33665d] overflow-hidden">
+                                        <div class="h-2 rounded-lg bg-primary" style="width: 32%;"></div>
+                                    </div>
+                                    <p class="text-[#92c8bf] text-sm font-normal leading-normal">Est. 5 minutes remaining @ 8.2 MB/s</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 border-b border-[#244741]">Recently Uploaded</h2>
+                            <div class="flex flex-col overflow-x-auto">
+                                <div class="min-w-full">
+                                    <div class="grid grid-cols-12 gap-4 text-[#92c8bf] text-sm font-medium px-4 py-2 border-b border-[#244741]">
+                                        <div class="col-span-5">Video</div>
+                                        <div class="col-span-2 text-center">Status</div>
+                                        <div class="col-span-2 text-center">Date</div>
+                                        <div class="col-span-3 text-right">Actions</div>
+                                    </div>
+                                    <div class="divide-y divide-[#244741]">
+                                        <div class="grid grid-cols-12 gap-4 items-center text-white text-sm px-4 py-4 hover:bg-[#244741]/50">
+                                            <div class="col-span-5 flex items-center gap-4">
+                                                <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-md w-24 h-14" data-alt="Video thumbnail for 'Tokyo Night Lights'" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBm5-_1tmxXcbWwXg7bb5Frl7S_19lnnYBQubiy1XxFsu0C3oDEN1mN940_xNy1Cnw-nzQFgqgokVtZZeRCAbwnEytiI67M-Sm6Ilg3jbITkXnsiCaNCJkqtMVtzfgdyhcCaSwaUNdJ_sDfPteg3zETns2WjGTzSoyyeymSOXh5_JNo4fKpnod_43yjR9bv8IMUVWYVocZ_uv2NrASVA3idIjRgECxaL6y2YYQ3B_AMv_IUnIMMC948vtbNZJoazoPeTrnkOg-9_q4");'></div>
+                                                <span class="font-medium">Tokyo Night Lights - 4K Drone Footage</span>
+                                            </div>
+                                            <div class="col-span-2 flex justify-center">
+                                                <span class="inline-flex items-center rounded-full bg-primary/20 px-3 py-1 text-xs font-semibold text-primary">Live</span>
+                                            </div>
+                                            <div class="col-span-2 text-center text-[#92c8bf]">Oct 26, 2023</div>
+                                            <div class="col-span-3 flex justify-end items-center gap-2">
+                                                <button class="p-2 rounded-lg text-[#92c8bf] hover:bg-[#33665d] hover:text-white transition-colors"><span class="material-symbols-outlined text-xl">edit</span></button>
+                                                <button class="p-2 rounded-lg text-[#92c8bf] hover:bg-[#33665d] hover:text-white transition-colors"><span class="material-symbols-outlined text-xl">delete</span></button>
+                                            </div>
+                                        </div>
+                                        <div class="grid grid-cols-12 gap-4 items-center text-white text-sm px-4 py-4 hover:bg-[#244741]/50">
+                                            <div class="col-span-5 flex items-center gap-4">
+                                                <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-md w-24 h-14" data-alt="Video thumbnail for 'Mountain Adventure'" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWyeI14DOtX0S8QEWqe-OUL2RlqBvbAc45PceSLgNWPLRZOJfnKBdde-u9NPolhdRYxxrkyH4PUu-GGk5TZZx9zLpgMCTUIikhY0NVfKHuFT9eMxOQfEa4hrYOM_WAPLp9q1sixQUOzhDvvyK3jHaIMvShA5AQltlWa0nBCWXR-otqZEy7FTU55xDYxqWta0FDULrIemP1iUFeKFF5iK_2onoSPYd3NiU9oe7FwxYnRnoK9sk574cgiCGQDh5J2KozqGha6HJStog");'></div>
+                                                <span class="font-medium">Mountain Adventure - Cinematic Edit</span>
+                                            </div>
+                                            <div class="col-span-2 flex justify-center">
+                                                <span class="inline-flex items-center rounded-full bg-yellow-500/20 px-3 py-1 text-xs font-semibold text-yellow-400">Processing</span>
+                                            </div>
+                                            <div class="col-span-2 text-center text-[#92c8bf]">Oct 25, 2023</div>
+                                            <div class="col-span-3 flex justify-end items-center gap-2">
+                                                <button class="p-2 rounded-lg text-[#92c8bf] hover:bg-[#33665d] hover:text-white transition-colors"><span class="material-symbols-outlined text-xl">edit</span></button>
+                                                <button class="p-2 rounded-lg text-[#92c8bf] hover:bg-[#33665d] hover:text-white transition-colors"><span class="material-symbols-outlined text-xl">delete</span></button>
+                                            </div>
+                                        </div>
+                                        <div class="grid grid-cols-12 gap-4 items-center text-white text-sm px-4 py-4 hover:bg-[#244741]/50">
+                                            <div class="col-span-5 flex items-center gap-4">
+                                                <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-md w-24 h-14" data-alt="Video thumbnail for 'Ocean Waves'" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD91yeudJvG6YVkogIOpOGhdOpwPnEw_Cvi_inK1tINE3OE0eSaGdUYFaXbG_XrXjJ44npr-FH2krO87mHqYOrTF7mT3WbNzP2_RH7b3UP4UoPrxG8xByv2TUVLWC_6DEpc0VKYs_yLT3njohtIOU2VYbMKpWYNlKY0MsOwSEITmQmrDD87a7epZB4RFLluIrpoKjB0umwduCE0WzxaqD2m2ckScKzo6GpQ5_Pw49usi5aqJA-3gXTIsknlYX3iOX-_h7_k9qUV6zI");'></div>
+                                                <span class="font-medium">Ocean Waves: A Short Film</span>
+                                            </div>
+                                            <div class="col-span-2 flex justify-center">
+                                                <span class="inline-flex items-center rounded-full bg-red-500/20 px-3 py-1 text-xs font-semibold text-red-400">Error</span>
+                                            </div>
+                                            <div class="col-span-2 text-center text-[#92c8bf]">Oct 24, 2023</div>
+                                            <div class="col-span-3 flex justify-end items-center gap-2">
+                                                <button class="p-2 rounded-lg text-[#92c8bf] hover:bg-[#33665d] hover:text-white transition-colors"><span class="material-symbols-outlined text-xl">edit</span></button>
+                                                <button class="p-2 rounded-lg text-[#92c8bf] hover:bg-[#33665d] hover:text-white transition-colors"><span class="material-symbols-outlined text-xl">delete</span></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

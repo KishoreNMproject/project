@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FrameStreams - User Profile</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .font-display {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1db9a0",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#0b1120",
+                        "surface-dark": "#1a202c",
+                        "accent-dark": "#1db9a0",
+                        "text-primary-dark": "#ffffff",
+                        "text-secondary-dark": "#a0aec0"
+                    },
+                    fontFamily: {
+                        "display": ["Poppins", "sans-serif"],
+                        "body": ["Roboto", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "8px",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px 0 rgba(29, 185, 160, 0.3)',
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-dark text-text-primary-dark">
+    <div class="relative flex min-h-screen w-full flex-row">
+        <!-- SideNavBar -->
+        <aside class="fixed left-0 top-0 z-10 hidden h-full w-64 flex-col border-r border-white/10 bg-black/30 p-4 backdrop-blur-lg lg:flex">
+            <div class="flex items-center gap-2 px-3 pb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">movie_filter</span>
+                <h1 class="text-white text-xl font-bold font-display">FrameStreams</h1>
+            </div>
+            <div class="flex h-full flex-col justify-between">
+                <div class="flex flex-col gap-2">
+                    <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary-dark hover:bg-white/10 hover:text-white transition-colors duration-200" href="#">
+                        <span class="material-symbols-outlined">home</span>
+                        <p class="text-sm font-medium leading-normal">Home</p>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary-dark hover:bg-white/10 hover:text-white transition-colors duration-200" href="#">
+                        <span class="material-symbols-outlined">explore</span>
+                        <p class="text-sm font-medium leading-normal">Discover</p>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary-dark hover:bg-white/10 hover:text-white transition-colors duration-200" href="#">
+                        <span class="material-symbols-outlined">file_upload</span>
+                        <p class="text-sm font-medium leading-normal">Uploads</p>
+                    </a>
+                    <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-text-secondary-dark hover:bg-white/10 hover:text-white transition-colors duration-200" href="#">
+                        <span class="material-symbols-outlined">settings</span>
+                        <p class="text-sm font-medium leading-normal">Settings</p>
+                    </a>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <a class="flex items-center gap-3 rounded-lg bg-primary/20 px-3 py-2 text-primary transition-colors duration-200" href="#">
+                        <span class="material-symbols-outlined fill">person</span>
+                        <p class="text-sm font-bold leading-normal">Profile</p>
+                    </a>
+                    <div class="flex gap-3 px-3 py-4">
+                        <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar for Kishore S" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA22Te6oM110PnL9gOd2Jxd14XnGlR6TUBSlpCK-UIh5V2ckNOjReybW_VyzfgnGwTgewB8Ud_vefPPfg9Wdr2zXr856-eQRJJJ2UcWGZqx_i0LCzEbaewSxEOUpUOUO-5UHU83lE9D-QrcZQnbke8DJkSQB0oT5_nr5qfdpui2rmRHSYTXepicWviWf1xo2TRbSfuKCJbp-2OuPyQOElRLy0HO4fwCZSetUHwijftqp0l9V1Alcm1Ae9xuPTO9tD9BII_Vcr3w2RM");'></div>
+                        <div class="flex flex-col">
+                            <h1 class="text-white text-base font-medium leading-normal font-display">Kishore S</h1>
+                            <p class="text-text-secondary-dark text-sm font-normal leading-normal">@Framestreams</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="w-full flex-1 lg:pl-64">
+            <div class="mx-auto flex max-w-5xl flex-col p-4 sm:p-6 lg:p-8">
+                <!-- ProfileHeader -->
+                <header class="flex w-full flex-col gap-4 p-4 @container md:flex-row md:items-center md:justify-between">
+                    <div class="flex items-center gap-6">
+                        <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-24 h-24 min-w-24 md:w-32 md:h-32 md:min-w-32" data-alt="Profile picture of Kishore S" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvHLC7WwT78zJI8_JPwfme4jpESUFUMcIYQ96G6bUEzv6usxhpXWQUby6ma-Dl4jEOoirKDinDoQLCChrnpnIo9XkhfQ6sIOfE6ZFUGXLR97t2oQZT95zP2pz0KcAS7agbI39Cf33R991WPu8kYuuDatKOWROxryhy2E2izIZ2hOjpdgp23M_hkRVZ0DTkX-sYmhKNRwGQrjUlrSKfQhQ6KzYsVPlr_GASS-adqWhbNIqm6_enJtyWH8YEGeQZvZ3hzh0NS-8EM0o");'></div>
+                        <div class="flex flex-col justify-center">
+                            <p class="font-display text-2xl font-bold leading-tight tracking-[-0.015em] text-text-primary-dark md:text-3xl">Kishore S</p>
+                            <p class="text-base font-normal leading-normal text-text-secondary-dark">@Framestreams</p>
+                        </div>
+                    </div>
+                    <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 px-6 bg-accent-dark text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/20 transition-all duration-300 hover:bg-primary/90 hover:shadow-glow focus:outline-none focus:ring-4 focus:ring-primary/40 w-full @[480px]:w-auto">
+<span class="truncate">Edit Profile</span>
+</button>
+                </header>
+                <!-- ProfileStats -->
+                <section class="grid grid-cols-1 gap-3 px-4 py-6 sm:grid-cols-2 md:grid-cols-3">
+                    <div class="flex flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-white/10 bg-surface-dark p-4 items-start">
+                        <p class="font-display tracking-light text-3xl font-bold leading-tight text-white">42</p>
+                        <div class="flex items-center gap-2">
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">Uploads</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-white/10 bg-surface-dark p-4 items-start">
+                        <p class="font-display tracking-light text-3xl font-bold leading-tight text-white">1.2M</p>
+                        <div class="flex items-center gap-2">
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">Total Views</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-white/10 bg-surface-dark p-4 items-start">
+                        <p class="font-display tracking-light text-3xl font-bold leading-tight text-white">15.3K</p>
+                        <div class="flex items-center gap-2">
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">Followers</p>
+                        </div>
+                    </div>
+                </section>
+                <!-- Tabs -->
+                <nav class="pb-3">
+                    <div class="flex border-b border-white/10 px-4 gap-8">
+                        <a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary pb-[13px] pt-4" href="#">
+                            <p class="font-display text-sm font-bold leading-normal tracking-[0.015em] text-white">Uploaded Videos</p>
+                        </a>
+                        <a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 hover:border-b-primary/50 transition-colors duration-200" href="#">
+                            <p class="font-display text-sm font-bold leading-normal tracking-[0.015em] text-text-secondary-dark hover:text-white">Playlists</p>
+                        </a>
+                        <a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 hover:border-b-primary/50 transition-colors duration-200" href="#">
+                            <p class="font-display text-sm font-bold leading-normal tracking-[0.015em] text-text-secondary-dark hover:text-white">About</p>
+                        </a>
+                    </div>
+                </nav>
+                <!-- ImageGrid -->
+                <section class="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-x-4 gap-y-8 p-4">
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A drone shot overlooking a snowy mountain range, the Alps." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCEVmCXpfPLtQc46v2ggLGtAzEj2wiQ7UFuB6NtHtReHJFOV_1e9F6tTsbCXYAQvN9eLvlvwu3fUerf1WigxjigM4HJA1za5gHteIhJXpeB1N3nDv3aK6uFNSWfr95VWnV9wnJXahG9Bqaevbo9oi1MYNzG3ry4KCNzKEwXlocIlD3Q4uT448I5e2ypITRUrKg-ZgeqI1sC9K2jgQvW8gtb7gS81NKNxqDGdz5ikxL_oP7c7rr7GNeAm0uDkKqEBu1l7Ob7JbhsWak");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">Exploring the Alps</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">125K views · 2 days ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A busy street crossing in Tokyo at night, with neon signs." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtwfNIg5AHXlNBApBn1_qRhh3lBWr6NQxd-WdS-bPtTX1vAwk0ou2-8nttjKSsVPYyDRZQx3QFHj1cu5ulfivWz_NFhT8FoRUHIPwNIoYm9nLixd8I_V5ezDQHhkKwj_oB3zixzQK9ehIrPwNeyt_awJLdFoLqmywm8kwelODfZ03lnvUnOIPP_5W3k64qrURZreTicdIcp6yTfGatYcSjIRd1fzuvCUmYApYsT6T_ByZ9TwlTGwQ4ngR7Sp5LpN9c3-ZbHrlw0fA");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">A Day in Tokyo</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">300K views · 1 week ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A cinematic drone shot of a coastline with waves crashing." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdhoz-5-pCi1Fp_HlBbo53BlenTcmd7nIO5TVYpOOvivA_fAMyWBgG1qx0tbHGI2480nBFbVEHET3IwgjOggDcPRlIIauNtjJ_0kadtvTaIBpDPBJdOqwaX33Q3eZWyMMYuQbFsJwpLdB3QJWbtDjfv9WtRXIV0tO8j86oqavxjJWW01Yh42RSeGFVgKo_TIY5uTSGnCCYX-ih52excBjAEkwRgNEUwZdaLSkwDBn7THRS7QHm0ono2ObJ02GPGvp1EdkYh3Eq2yU");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">Coastal Drone Shots</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">89K views · 2 weeks ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="Close-up of street food being prepared at a market stall." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWOn1N39LwaAXNustUmBFaji4lxG10z-uGVbp3w7FF2MNXe_h6gcGqs7-hoG7OqDRJDPGR3FxQpVuU_yvFeearnSHW9lVbr6qohbNZ2xp11ri3E8QPDAgCfjKzmxVF664lRuSg3gZsrbZGNpX8nMsXmJ0qXHZrS-3ZYu0KLxBMC83NbpUqcoQNz4XI3DQrYW7c0KvSZTFZ3x9lnnjqt-azkqQAhmbkdtOMinB2ua8sgK_XLlPGfESFyx3ziwib01_n8-CZjqLwpb4");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">Street Food Tour</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">540K views · 1 month ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A minimalist desk setup with a laptop and a plant." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFgC6_o9zVRLs6kJoa5epKpbW7qdXgoO6EPSFAFoZmw9UT85IPrxPZ_VI5oH4DTL685SSGcIaWr5uzGE9-Sg9poLqX250HXJQEVqsz6cPyEa5Hxjql1UwMgc4IVvn4Hm5HHslDdne4MpgP9_lXIR-q0IxnjbM2MUEXJIEISEmCJUQVwLF4BLpzM_qZ0DqqXyY67rqI2GXDBdfMwN4e2ECm7OdpLvhC7lxoVQ1CpryxACZqR6FH2ExmQ-so_KcCf3mM7hxG2WUMOMA");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">Minimalist Desk Setup</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">210K views · 1 month ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A person editing video on a computer in a dark room." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_JCUYzKwyDydLczl8OvYkhZUKZ2OA0ss0di6pIDtsF71izUkyeLCfrVBmAvsGD2pAcdfvSfRUBH-0WNbCv5tUzI4xs0SaF5I3Jah1ILn3JIH_a3lTl7MrFdVbu32f7XeaunsIG1mxiI7Qi2r432MzDdvzWF8Rvuld3RW4MONLLOKc5pEDqjrHMnOQ-EtZwOMB2YbaJhp6YzoNofrK9kDii3i2IwH5-W8fbq9t0M48lZmh4OD8D0VF6oODLJN7TTHGM8MXOfN0G2k");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">How to Edit Cinematic Video</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">1.1M views · 2 months ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A flat lay of various camera gear on a wooden surface." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8mVlbcF6QxENfpjPJCt7YAr8EK8Z2CUK8jV3wJ7mLCEbyA8ALRSqlflzIwCRB-02OvH39utSJPo4toAZBBMDJpZ4ZBNk4Kdnrc4qpt-6MQmZUIgM-7gdymQxEikt4iTBhNhzHcVASwznvoraVhxWyJfcsWiTEEbDmX_UTdZgrAzLMIMcIArmfS9VmfDgWz-kho6KWG6w6poq-KBDX6H_WtkauWF6aW42u7cGbQR3_fYfjR7pc9FUIN_7eTKwDJQ6YqNtIYFRhXGU");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">My Camera Gear 2024</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">450K views · 3 months ago</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden transition-transform duration-300 group-hover:scale-105" data-alt="A latte art in a cup on a cafe table." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBb3JP3MLlcRGuSX9HhMObh6mgG7awX549TC8wsje9kuVbJ4qz8RHAS-wjle8HqtkItvoVR0_3xHyYfSx7hQz_BBh33NMRilIcYl7EYhAMufS8JGzCdXU11nn_T8Cgpk8d3Huo7i0qGFjGb5bcSAd50VC05d1IUE7NA8a8cGWAVHS2X_Iazm2FXl6qgoXAr4XltyudBrMFz19xsi8RwbD0snaiHdes58lqRtrPOVdhpGfKwT63-B0-ONjMZqrsmpV1_GLNu5WEdI1A");'></div>
+                        <div>
+                            <p class="font-display text-base font-medium leading-normal text-white">The Perfect Coffee</p>
+                            <p class="text-sm font-normal leading-normal text-text-secondary-dark">95K views · 3 months ago</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
