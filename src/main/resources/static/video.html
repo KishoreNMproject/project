@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FrameStreams - Cinematic UI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1db9a0",
+            "background-light": "#f6f8f8",
+            "background-dark": "#0b1120",
+            "card": "#1a202c",
+            "secondary-text": "#a0aec0"
+          },
+          fontFamily: {
+            "display": ["Poppins", "sans-serif"],
+            "body": ["Roboto", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem", // 8px
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-dark font-body text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-card/80 bg-background-dark/80 px-4 py-3 backdrop-blur-sm sm:px-6 lg:px-10">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M39.5563 34.1455V13.8546C39.5563 15.708 36.8773 17.3437 32.7927 18.3189C30.2914 18.916 27.263 19.2655 24 19.2655C20.737 19.2655 17.7086 18.916 15.2073 18.3189C11.1227 17.3437 8.44365 15.708 8.44365 13.8546V34.1455C8.44365 35.9988 11.1227 37.6346 15.2073 38.6098C17.7086 39.2069 20.737 39.5564 24 39.5564C27.263 39.5564 30.2914 39.2069 32.7927 38.6098C36.8773 37.6346 39.5563 35.9988 39.5563 34.1455Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M10.4485 13.8519C10.4749 13.9271 10.6203 14.246 11.379 14.7361C12.298 15.3298 13.7492 15.9145 15.6717 16.3735C18.0007 16.9296 20.8712 17.2655 24 17.2655C27.1288 17.2655 29.9993 16.9296 32.3283 16.3735C34.2508 15.9145 35.702 15.3298 36.621 14.7361C37.3796 14.246 37.5251 13.9271 37.5515 13.8519C37.5287 13.7876 37.4333 13.5973 37.0635 13.2931C36.5266 12.8516 35.6288 12.3647 34.343 11.9175C31.79 11.0295 28.1333 10.4437 24 10.4437C19.8667 10.4437 16.2099 11.0295 13.657 11.9175C12.3712 12.3647 11.4734 12.8516 10.9365 13.2931C10.5667 13.5973 10.4713 13.7876 10.4485 13.8519ZM37.5563 18.7877C36.3176 19.3925 34.8502 19.8839 33.2571 20.2642C30.5836 20.9025 27.3973 21.2655 24 21.2655C20.6027 21.2655 17.4164 20.9025 14.7429 20.2642C13.1498 19.8839 11.6824 19.3925 10.4436 18.7877V34.1275C10.4515 34.1545 10.5427 34.4867 11.379 35.027C12.298 35.6207 13.7492 36.2054 15.6717 36.6644C18.0007 37.2205 20.8712 37.5564 24 37.5564C27.1288 37.5564 29.9993 37.2205 32.3283 36.6644C34.2508 36.2054 35.702 35.6207 36.621 35.027C37.4573 34.4867 37.5485 34.1546 37.5563 34.1275V18.7877ZM41.5563 13.8546V34.1455C41.5563 36.1078 40.158 37.5042 38.7915 38.3869C37.3498 39.3182 35.4192 40.0389 33.2571 40.5551C30.5836 41.1934 27.3973 41.5564 24 41.5564C20.6027 41.5564 17.4164 41.1934 14.7429 40.5551C12.5808 40.0389 10.6502 39.3182 9.20848 38.3869C7.84205 37.5042 6.44365 36.1078 6.44365 34.1455L6.44365 13.8546C6.44365 12.2684 7.37223 11.0454 8.39581 10.2036C9.43325 9.3505 10.8137 8.67141 12.343 8.13948C15.4203 7.06909 19.5418 6.44366 24 6.44366C28.4582 6.44366 32.5797 7.06909 35.657 8.13948C37.1863 8.67141 38.5667 9.3505 39.6042 10.2036C40.6278 11.0454 41.5563 12.2684 41.5563 13.8546Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold font-display tracking-tight">FrameStreams</h2>
+</div>
+<div class="hidden flex-1 justify-center px-8 lg:flex">
+<label class="flex w-full max-w-lg">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-10">
+<div class="text-secondary-text flex border-none bg-card items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-card focus:border-none h-full placeholder:text-secondary-text px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search videos..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex flex-1 justify-end gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-card text-white hover:bg-primary/20 transition-colors gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-secondary-text">upload</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-card text-white hover:bg-primary/20 transition-colors gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-secondary-text">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image, a gradient of teal and purple" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDE9i5Ox83vSIxml51U9PLQeHMLFc5wJohaXXi_3DpeE5afTnmf0f77KNZBAERHBhjO3jtXFpSCaqMU1RMc8Wtr0BL5EoryWo2v3aHHsjTqJrTx0vIVXyOdUZ2OUjqgA1zeTSzbSLoRuYX4AxWQAjKsjzIQjsnJpg1mk6OKCDw8AcrJi1vgt5WrZa0yTqu_K_eh5Wz6ALxwmCeGy73IIYuq2v5LpWlt_h4JpIYaOpyTIM-64jPVsLNbuND2uhKFiI3z_xotVv6GE1E");'></div>
+</div>
+</header>
+<main class="flex-grow container mx-auto p-4 sm:p-6 lg:p-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Main content: Video player and metadata -->
+<div class="lg:col-span-8">
+<!-- MediaPlayer -->
+<div class="relative flex items-center justify-center bg-black bg-cover bg-center aspect-video rounded-xl overflow-hidden shadow-lg">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A cinematic still from a nature documentary showing a lush jungle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmd0vX4oHQoZVWtHPwV_fZUdJf-BCOn48ZQx6LIsuD9M7AV4gMt0qMto2FLdsiiF86KRnFOWdct9J2Yk9iGuUm9mhSOiNTTIjLFzzqAWTw4og038ZxVVem8xuM1Sst48iA7fNAQQqbPpZX2oRjJrgxvTO11xeIrsh5ip1tE0qbTF_lV437Q0L6wKuLtnMUmGRqGpmygZO1gDP-P3rzBt9VN4Ia3n6xhLc8ZCYPjynm5krxE5QPAto465BAv3SLHTK2Z6GUeVN6mjo"/>
+<button class="relative flex shrink-0 items-center justify-center rounded-full size-16 bg-black/50 text-white hover:bg-primary transition-colors">
+<span class="material-symbols-outlined !text-4xl">play_arrow</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 px-4 py-3 bg-gradient-to-t from-black/60 to-transparent">
+<div class="flex h-4 items-center justify-center group">
+<div class="h-1 flex-1 rounded-full bg-white/80">
+<div class="h-full w-1/4 bg-primary rounded-full"></div>
+</div>
+<div class="relative -ml-1">
+<div class="absolute -left-1.5 -top-1.5 size-3 rounded-full bg-white group-hover:scale-125 transition-transform"></div>
+</div>
+<div class="h-1 flex-1 rounded-full bg-white/40"></div>
+</div>
+<div class="flex items-center justify-between mt-1">
+<p class="text-white text-xs font-medium leading-normal">1:15</p>
+<p class="text-white text-xs font-medium leading-normal">4:30</p>
+</div>
+</div>
+</div>
+<!-- HeadlineText -->
+<h1 class="text-white tracking-tight text-2xl md:text-3xl font-bold leading-tight font-display text-left pb-2 pt-6">Exploring the Unseen: A Journey into the Deep</h1>
+<!-- Metadata and Actions -->
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mt-2 border-b border-card pb-4">
+<!-- ListItem (Uploader Info) -->
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Channel avatar for 'Nature Explorers'" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBUQveET_XItZVKeu55a_5_62iYDhPenBtrM7gKaSp6BgFBBy736LbMwxqYop_ZNCD5AUJu2zh19PBLALz_WRAG7N6aJ5dW0DcmeY06RtWDgxH-gWQ_tEdymiJdBqJOwLXAANzVuAHAE-ERf9lxCpHs-Vsx9WvSc-S2G2tqMq9liiv3Sn6cY4TZhnoRpule58_ifaA92DDdH0Bb8epfsop0JMqWlxWXXHK5nbKAcDufbeV8TAUtV0MrMCe1kRDYCiW3ISrrmeNucOM");'></div>
+<div>
+<p class="text-white text-lg font-medium leading-normal font-display">Nature Explorers</p>
+<p class="text-secondary-text text-sm">2.1M subscribers</p>
+</div>
+<button class="flex min-w-[100px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold font-display hover:bg-primary/90 transition-colors">
+<span class="truncate">Subscribe</span>
+</button>
+</div>
+<!-- ReactionBar -->
+<div class="flex flex-wrap items-center gap-2">
+<div class="flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-card hover:bg-primary/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-secondary-text">thumb_up</span>
+<p class="text-secondary-text text-sm font-medium">12k</p>
+</div>
+<div class="flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-card hover:bg-primary/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-secondary-text">thumb_down</span>
+</div>
+<div class="flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-card hover:bg-primary/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-secondary-text">share</span>
+<p class="text-secondary-text text-sm font-medium">Share</p>
+</div>
+<div class="flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-card hover:bg-primary/20 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-secondary-text">download</span>
+<p class="text-secondary-text text-sm font-medium">Download</p>
+</div>
+</div>
+</div>
+<!-- Description Box -->
+<div class="mt-4 p-4 bg-card rounded-lg">
+<p class="font-bold font-display">1,234,567 views • Premiered Oct 26, 2023</p>
+<p class="mt-2 text-secondary-text">
+              Join us on an epic adventure into the heart of the Amazon rainforest. In this episode, we uncover the secrets of its hidden ecosystems and the incredible wildlife that calls it home.
+              <a class="text-primary hover:underline" href="#">...more</a>
+</p>
+</div>
+<!-- Comments Section -->
+<div class="mt-8">
+<h2 class="text-xl font-bold font-display mb-4">245 Comments</h2>
+<div class="flex items-start gap-4 mb-6">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" data-alt="Current user's avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4cv8MJCtY5eoMXsgNsIg3WHGahnxi7wHUOe7auyygANxz5JemypwG1mcPsckxG0gXSNEVkanyAuxiOM-hCN6jBR2hKWZFfIyfHw0zMDgf2LcCtAHs4PCX0vAnnEni2aZyEai84MGh4uCqFYpBP6u3AHHDEAAVZPhLMWhW4lHOQTp46hcUkGFT4CHQrzA9ssPKtAq5nCLehlVLMI0AkvI3-p8JCwEmQsFXxI2wKDyTX-BJXr1AhOKzMMv8n6heUO-IK3onv-XlGco");'></div>
+<input class="form-input w-full bg-transparent border-0 border-b-2 border-card focus:border-primary focus:ring-0 text-white placeholder-secondary-text" placeholder="Add a comment..." type="text"/>
+</div>
+<!-- Comments List -->
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" data-alt="Avatar for Alex" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQZBgq5jrVzXIBNNIHHe09Q2ghZKDbVAkodaUy21uSszAKgzKMGrXpPgKXwWWF8QaHAvRSfmaIcKi4nL5xp5o0DpAUmOhqzAFkMJy-KRvKYfnyMQ9NU2kjKw_2C5kjcHb1OQFdSqONGLTdSD-6sV-o7mWUO8cFviLPpgsctpYuAku9hjgEo-F94nusUhzrzDoRJmueDtRR6C7J_edRaNWzKcHsPRcHIRNNUqefQVvKVshYRMVhiP1cvpMU1KieYi_SzlbJd-DJCAU");'></div>
+<div>
+<p class="font-bold text-sm">Alex Doe <span class="text-secondary-text font-normal ml-2">2 days ago</span></p>
+<p class="mt-1">This is absolutely breathtaking! The cinematography is on another level. Can't wait for the next part!</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" data-alt="Avatar for Jane" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBXnb57jzYMYT_iqcpttf-ofpH9OrWpaWdYnkyF0D_iViGnZJUHNpeYEzHEWvuxlguPaepAq_EVbJTTCbhemjLfOhFZvDbegX2ovtJrdmOM2bLaDqE9ZTr8KhixRDca5s_jA6Z07TAOBFth3qwXJt6LGw4jbKVOLqkluEgZ4kf5u_xTiAODyDJCtKve4qKJVksshMAndB7gOSD7sgi0hi8ZLNh90s6amU4KOJciEUtYydGSgotZpvFNDqSVUWNSu9y7h2EW1GOP8Q");'></div>
+<div>
+<p class="font-bold text-sm">Jane Smith <span class="text-secondary-text font-normal ml-2">1 day ago</span></p>
+<p class="mt-1">Incredible work by the team. I've learned so much.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar: Related Videos -->
+<aside class="lg:col-span-4">
+<h3 class="text-xl font-bold font-display mb-4">Up Next</h3>
+<div class="space-y-4">
+<!-- Related Video Card 1 -->
+<div class="flex gap-4 cursor-pointer group">
+<div class="w-40 shrink-0">
+<img class="aspect-video w-full object-cover rounded-lg group-hover:scale-105 transition-transform" data-alt="Thumbnail of a forest path video" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFBqQNJi8BFDDVpQIYV6MuYCCSVyJmKb6cmxI8JkcuOrFT0ghLjeKWNvrA7u_5HjII44pvc98xarZ1zYDQxeQt95eHbGLi70JYMho3YfexBFXfd6TsK-yKIv_HtgNBPmpVhhy-cjCWleu2cfDel-Bsa2Jz3wMX31JLWlrmXySxXeAUZ8amZ-BVIdOVUMvhiyRQJpbxt8VYzHupiYX6vwJpono6DFKlYe7_TqfUzJcLyKeaMionyUgy1wzybiZu09iUVfuzG12qKGI"/>
+</div>
+<div>
+<h4 class="font-bold text-white leading-tight line-clamp-2 group-hover:text-primary transition-colors">Secrets of the Ancient Forest</h4>
+<p class="text-sm text-secondary-text mt-1">DocuWorld</p>
+<p class="text-sm text-secondary-text">8M views • 1 year ago</p>
+</div>
+</div>
+<!-- Related Video Card 2 -->
+<div class="flex gap-4 cursor-pointer group">
+<div class="w-40 shrink-0">
+<img class="aspect-video w-full object-cover rounded-lg group-hover:scale-105 transition-transform" data-alt="Thumbnail of a mountain river video" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCdqFe7uTh4UR65gqaEOqFBQ0IIY3BtMEbpWiXgz3LRmUOW50dXt4w65YzaAX-RHaOznX9DUZyRevWOD3u1VxtrranfGnEKg6-cCSSfWGT5OENoQK6N6D-Z9J0jKxgiB_OQ_-eBjl3GOKkBmEHrX86WCA1-HaMdgcnh2FSclsJFMM6UA0RqhQS2A7pt2QrzYHlOnEZ14-XxMMi6xS8XuuuTbJ_DmevkARZAZ4S7NWQzFZRCJzNJ5oaNZXXFY9NpCgT38duPY2rXfU"/>
+</div>
+<div>
+<h4 class="font-bold text-white leading-tight line-clamp-2 group-hover:text-primary transition-colors">Journey Down the Crystal River</h4>
+<p class="text-sm text-secondary-text mt-1">Nature Explorers</p>
+<p class="text-sm text-secondary-text">1.2M views • 3 months ago</p>
+</div>
+</div>
+<!-- Related Video Card 3 -->
+<div class="flex gap-4 cursor-pointer group">
+<div class="w-40 shrink-0">
+<img class="aspect-video w-full object-cover rounded-lg group-hover:scale-105 transition-transform" data-alt="Thumbnail of an aerial landscape video" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz_f3PxSd62ej83x7D9wMcCw7OjTdoMF72J7TVp_9s6QicIyHZuQzeUJL5IAGTd-VRWfjnZqEWQhD_hMT9lh8Rmek7elfpXFvQQQpVueJsMsz3TlDOzubQ90OBg4Ha6iOZvOI6ac3-r4_Osa12spCfKstiStRSFYS8uKRVAjr_-ec8bq9BrK1eb-4V168mWpxxNkQAIfplv2vxyFkpO0l2Dr9JJa62L8vQvKoZ-SOKf3jllPW-GYwOyrg610doY_1MBeH302IDASs"/>
+</div>
+<div>
+<h4 class="font-bold text-white leading-tight line-clamp-2 group-hover:text-primary transition-colors">Planet Earth from Above: 4K Drone Footage</h4>
+<p class="text-sm text-secondary-text mt-1">AeroVistas</p>
+<p class="text-sm text-secondary-text">15M views • 2 years ago</p>
+</div>
+</div>
+<!-- Related Video Card 4 -->
+<div class="flex gap-4 cursor-pointer group">
+<div class="w-40 shrink-0">
+<img class="aspect-video w-full object-cover rounded-lg group-hover:scale-105 transition-transform" data-alt="Thumbnail of a waterfall video" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjOIuZnd0QV4-Oo9xpSnIf_ttl-gwBZ7XrPDjXGqX7MuRzMSTnDNZ62WbeYzRVSSdBcbW9sNKndiBmR56GbUg5uBZ7kMKIL37dxS0yBMPorDAmV85KNMxtIqeMtTKm9TpmwNuUHjPIUorVNhlIhNmQl9dIPdUmEEQ3GUSRcWSXeov7dlau4s_isF3VjlEz8jhp_BHzw4PBEvLl-917zM789uXClbuAXFvDXFivoBPrP6AV-UhVlr05kuvanMWPbNNsVd9Mg0VcIr8"/>
+</div>
+<div>
+<h4 class="font-bold text-white leading-tight line-clamp-2 group-hover:text-primary transition-colors">The World's Most Epic Waterfalls</h4>
+<p class="text-sm text-secondary-text mt-1">Travel Junkie</p>
+<p class="text-sm text-secondary-text">5.4M views • 8 months ago</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</body></html>

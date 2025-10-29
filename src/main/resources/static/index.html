@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FrameStreams - Cinematic Video Platform</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .glassmorphism {
+            background: rgba(11, 17, 32, 0.75);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1DB9A0",
+              "background-light": "#F0F2F5",
+              "background-dark": "#0B1120",
+              "card-dark": "#1A202C",
+              "secondary-text-dark": "#A0AEC0",
+            },
+            fontFamily: {
+              "display": ["Poppins", "sans-serif"],
+              "body": ["Roboto", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "8px",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-dark text-white font-body">
+<div class="relative w-full flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 right-0 z-50 flex items-center justify-center py-3 glassmorphism">
+<div class="flex items-center justify-between w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-white">
+<span class="material-symbols-outlined text-primary text-3xl">movie</span>
+<h2 class="text-white text-xl font-bold font-display">FrameStreams</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-secondary-text-dark text-sm font-medium hover:text-primary transition-colors" href="lib.html">Browse</a>
+<a class="text-secondary-text-dark text-sm font-medium hover:text-primary transition-colors" href="lib.html">Categories</a>
+<a class="text-secondary-text-dark text-sm font-medium hover:text-primary transition-colors" href="upload.html">Upload</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="hidden sm:flex flex-col relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary-text-dark">search</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary border-none bg-white/10 h-10 placeholder:text-secondary-text-dark pl-10 pr-4 text-sm font-normal" placeholder="Search" value=""/>
+</label>
+<div class="hidden md:flex items-center gap-2">
+<a href="\register"><button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Sign Up</span>
+</a>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/10 text-white text-sm font-bold tracking-wide hover:bg-white/20 transition-colors">
+<span class="truncate">Sign In</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 hidden" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBIYGwvG8uBniF57IVjPxTGw9mS4rxA42NrHl2XsOTJ-wmH7Z3YbZ_nmBF3rGmE6yd4Na-ZyAi9Q7Y6edpx9jH_J8mK-qBirjeEzRgNrln_Eat3Fx4-o5CQFmhXIwm_ZcAW6qo26WchMMMkaKKk0qQU5qktXyRC2ck4oQMvUBJkXNbvm5-N9HqfER5hik8wWAikHvZO0q9XnLHiG-cJocIjMKJWUiOlnh0HndNiwwZIuGqKbb3m42YNQ6Oq05-Q8yaNZesNPoUYIr4");'></div>
+<button class="md:hidden p-2 rounded-lg hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-col items-center w-full pt-16">
+<div class="layout-content-container flex flex-col w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+<!-- Hero Section -->
+<section class="w-full mt-8">
+<div class="flex min-h-[520px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-start justify-end p-6 md:p-12" data-alt="A dramatic scene of a person standing on a mountain peak at sunrise, featured for today." style='background-image: linear-gradient(to top, rgba(11, 17, 32, 0.8) 20%, rgba(11, 17, 32, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6EaiQPy8mBfwOSia0gaZCFkIFEtUpyNHCG54Rdx4hv6O1gWziYh4YKIxxWxFWQAGKBCQFyRAgm_2AG309pxaNhg9vHSpQfQZ1UrQH0ap2HvoD4bzsXLA6su2zRmrWvlPE5s3ZI7SiGj0SC3DncTCmJDunh2IATKDAzG_AucxmLYYD4-YDjZ5-LgjpkAiwn9PJ_eZGqSjvqqGAgGOeN5rta8ka4t13W5AnwBXInKNAWG_67G5we7mc7t555701_mP2i654q-sywF4");'>
+<div class="flex flex-col gap-4 text-left max-w-2xl">
+<h1 class="text-white text-4xl md:text-5xl font-bold leading-tight tracking-tight font-display">
+                                Featured Today: Epic Mountain Adventure
+                            </h1>
+<h2 class="text-secondary-text-dark text-base font-normal leading-normal max-w-prose">
+                                Experience the breathtaking journey of a lifetime as we explore the highest peaks and deepest valleys. A visual masterpiece.
+                            </h2>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-dark text-base font-bold tracking-wide hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined mr-2">play_arrow</span>
+<span class="truncate">Watch Now</span>
+</button>
+</div>
+</section>
+<!-- Trending Now Section -->
+<section class="w-full mt-12">
+<h2 class="text-white text-2xl font-bold leading-tight tracking-tight font-display px-0 pb-4">Trending Now</h2>
+<div class="relative">
+<div class="flex overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden -mx-4 px-4">
+<div class="flex items-stretch gap-4">
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg min-w-64 transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Thumbnail for City Lights video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLupCm7keKSVPKyUivj0I0MQk3YjsDnMhhMQqPA0fAlAEEe8iKuGxuubczqrfIsyE0U01pMBSgMdXPH5F4gDOkgXLWE2OXoCp5Eown-40CIAkmqFwUEuelbMdTd6Ixbu2QDKQQ9-ZXeBcv02flyLrMH_CkY7xCQG8pGtWBMWUMGiho2gptGW0deg7brtkralyHNQgNjo9UzzGruGqOfsYQgkrfAHB030moRvvUS1OJ75Z0MaFjMZFYi-G4dohjgf5eb5gnT1RJ1zY");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">City Lights</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Creative Films</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg min-w-64 transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Thumbnail for Deep Ocean video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGsjES3Q3TwssNlyTgoY6xtJx-Xgmd6rfdY8V0grt2hIk-wRMfiW0jyMNAOM6XDC6PAB3DSPFFNpx0z1WAeDlJx1US5HnGuQx11Izx0WsNuH3wVH3Lg8E9CKwb3nNSXAaIy9DQXA-mTrB_XwKqyHncqdqQrfMDvAh12-4xDsMxgP5bG9brK6OI9cv7qZsTpyZ7-5nMo01DXvU8K5CQpC_CWGy_DM8-PSf3IxVEGXV8RONtVPY_B3GZzL1RquYw7OwMgHHLjkcqlfo");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Deep Ocean</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">NatureDocs</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg min-w-64 transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Thumbnail for Spicy Bites video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxiCqxFnAyWC9SDguWdeYok0jZLNl_clkQb-fmuPAGgTwCxX84hpUS7bIVMzRrNWGcxwXxEOXIPMyDUnjnxHsaG_Fz77NR0lKYWq5wCIE-hsZd329hSbYTbZy6hl4hFxwmluSduZTXTXB50IS4A96to3Nm4OgzfcUHqPkR4uIqNvzgMaGbr3wSVCF6Wg0ygNwLhoBqqDUZIdX1l4Zl_Tf4cTkT7NJ8VAHDf1BVCgHiM5obfp9O9YWVKAMIqCOWliS7TGj6EpAz_r0");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Spicy Bites</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">ChefMasters</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg min-w-64 transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Thumbnail for Future Echo video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNozZ-onRZ8cKYAsn9zW2SjQ36etsbKv5LCI-krhA2Cu1ovKDvY1fN_0zB69HXs1ziYT11dLdwW4JmK54qQxCfR4et-H9hwvx2hHEr0avXJvs_CnP96RUiibS-2KvIvgzM4DcIzqZguzk3KroQTAX69KOAors_cgFjAzaZely3KeawYVX7kPnED1_XEQXg92fN8bFSLaGnvzEalEiJEHJEE3-ROQcqS45AFz4a40q9cyNKsT7qeG-bWEF-CK32n6PXpjDM1yN8TKo");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Future Echo</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">SciFi Central</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg min-w-64 transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Thumbnail for Tokyo Drift video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAdwAwqXhnUKCtq6oQu_uKhfjknmYZZOTKNrrS771NpqcjQ-Lvnt_9NcLbexWzWnUkuSeZivM1LaJrUqJrHlgLqn_H4w35hKhc993Wn-aGoXcEKJCXCrsfTLElJWMqI__ymO-EYPm8_0XYGL9mPAOkWad7qLmrcqd--DSybDsn5yEKnTriX8Z7HSmKE8CQ5XA3fTFf3kb703wdtRxZ2Niqagyt0jUnsigHAQMOn8wGYiSeC7qg7fdap9IeE3jtYShJN2kedro86fdU");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Tokyo Streets</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">VlogVentures</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Freshly Uploaded Section -->
+<section class="w-full mt-12">
+<h2 class="text-white text-2xl font-bold leading-tight tracking-tight font-display px-0 pb-4">Freshly Uploaded</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+<!-- Grid Item 1 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Abstract art thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBnVGIUgO27dfD-Uur61V4h-YD2PGSKgCiEtJmOflQGzbHwfyxk9Jkej2B1ANf1UBXN3BYVdHWFM6vOFndPlEcPReBE1KZI3ldULP2-u22Heow8twGSjIvrOQEQ3_tg127_1xfZNLP005PthRUdFw3pCHTat9gq7fe1tu36UydphXg3cBBPPOR8ab6zijQKKU41df9VoJafNplArU4d-1dirPLbLp7L_3JRhoOF3SHbjxxj8eaBkEI7pHyNNukYBfdNTEqBXDc8fY");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Color Waves</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">ArtFlow</p>
+</div>
+</div>
+<!-- Grid Item 2 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="A lone cabin in the woods" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJV_lJA79eKVkQy3ZVWxeBkP1t5JgW9TjZL96wYZdGUG6s7o9U_VC1uhLlLaGrqo0tEHmnOHJgn1EeY1qZ6BzTZcfrqNM21fXK_A-uZRC1QPwCldjEeJ6yMVUXdYMXhYKodFqNlQjtliL8_FFc77F8i87q9l3KXS3b_AiMWY-eTy1QS3Q9uYrK8KV5k1mQzf87CqRDpnXPtDeaJxvJRm5HT4W-rqhavebVt-HMEwGz7eGIPwzmKZ1XTtGinmSEULAidI8LAdSxKM0");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Forest Retreat</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Solo Hiker</p>
+</div>
+</div>
+<!-- Grid Item 3 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="A modern architectural building" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtr_8cM4EKwxR60GgcJGiPCSnWw5lHjaNUReCnmBj5YsjdCsQYRJj21dyT2s81SMmAbk4XF-19vWk8veMpg2QFqKqzJAd8P6pPrsmxTMWuvEBSeFx10j17vaSelCbuNfG9L2pvnnjuh6t5EgaDEWJuT0PwMdk2zcOfcpJzfoaG0ocO7ZiipjX2Ya2NVFInV2Pdjj4tFQQV-LfKFRdyygyE6O_VMorDT5bsKwtaiqXVwqwP2jzwz9b3MA-AZh06t_z4lp9ZGTDzEQs");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Urban Geometry</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">ArchDaily</p>
+</div>
+</div>
+<!-- Grid Item 4 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="A person surfing on a large wave" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwmLvY0Gf_bLQoffTOY0eDlaH_eNUYIUsiqd97omQ_zIGsbKZjJrXR-mFHqHaO7veztKVVqEt0hGnhbl1xHf5-FpEvwoIyNwE6mUYI9SVFqzzulOToWU8Esuubnocw53uONuehOVyuY8yaPLxPGgJgHua-V8UIyZ9ILZWQoc_mki55KvTq_uz5PYQA8XrCKH5OW3DC0YxmgH0n83Vsg7cCZYHjLKKiqYb2KNchokYcXpuKBxiNWwX968Nrv66xz_i-zLe1wtrE7Ss");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">The Perfect Wave</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Surf Life</p>
+</div>
+</div>
+<!-- Grid Item 5 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="A vintage record player" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPBDrPpuC2oDLZEtqOwkt7OgvRBWzU5X1c_vkfXTJdPuiBYyi0_e4Kc2-IhNQAVsLEIXg1k3l9mus4ejqgLOSYM_HXk4gTkJ8hmNQiW8UYVbAjJAzgxYURjr049IFsJH-9YfQcssfHfHe_Vdwup9bw8pt35msJKnryME6dGBqcoaI2ft4OLLJ7k4oK3RhgGoRTx1ZZo96TKdAuapyI5bWtOnmPUiakoMqTbAR8P3P6jjD20NDY30V-5yzi9E1m215_xxszRZ6fHhY");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Vinyl Grooves</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Music Makers</p>
+</div>
+</div>
+<!-- Grid Item 6 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="Delicious-looking pasta dish" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBo4x3OyTfYSfGtUHaVU16dhDbTqLW3s2abdcAYBDK_2K_0hMhuONAdMkCXgPbr_CEgnn2sV1WZmsmzIslogWONPQHIK2Cr2IB3SA3I0oHrFSak4z07Beb4Y4B-cbytUMDusi-0dznP9WKiNKMnXBFZkWaj7tFOgsU7bROmsop-IiIriFyKFkNxX2AOSZe7zWeYEQqSVf01seJ4x7sCB50z2d3U2iz1bbuup21fHRnmQ3df1QBTPcpd0tupvbFH1w1jppjbBtadgYk");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Pasta Perfection</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Home Chef</p>
+</div>
+</div>
+<!-- Grid Item 7 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="A satellite in orbit around Earth" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCajDZN4m9kpK4EEzotY8LSJoPNHdNduJ4u8fIXNTlqTSSdxwABzw8O67rgNJ6mX_c2h4Npv7Rsxf7K_61_oZ7u2k0PaJkJOOe4IkBoBZgwdzNi9jv6gyQ1odJrU1Sn4H8BK8eBtyGCqGZHYtL9obZgovLq-t0gRGb1ZHkwTAECL0gTB3Brzi5zqNXq3RKKqLs-FTTvQQNVRJR8fJ58zrzDwXqCUjq8NAZWCEzagryvfdHvZvhCRQxDqN3zlwvdkbyZzxXNnIXMPyM");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Exploring Orbit</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Space Today</p>
+</div>
+</div>
+<!-- Grid Item 8 -->
+<div class="flex flex-col gap-3 rounded-lg bg-card-dark shadow-lg transform hover:-translate-y-1 transition-transform duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg" data-alt="A person painting on a canvas" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCajK8ycnZoyToSyz5cANI0OXEkKlbuyaXuXUt0Dcyjmxw3KAOAB82GCzq6Q6-NI5Ffsb_DTCVX3IGureqfA2lN45HcmetnNpnpp_BqBbGGAd4391ncnXWyUtXmjLxmus8y_NZ4jvkeez5Uue0SZh9cNme1ZfaZ0se80euc8ZNprpYC7Z2G4VrGUkX-gLXcz_8awLkyYmk86Zf5dsHrvm-NKoU2853OUUR9KvT0OjKp4y9h8-uRt5Qek8LntuXQs6BulC33_a1Jy8s");'></div>
+<div class="flex flex-col p-4 pt-0">
+<p class="text-white text-base font-medium leading-normal">Canvas Dreams</p>
+<p class="text-secondary-text-dark text-sm font-normal leading-normal">Paint &amp; Pixels</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full mt-20 mb-10 border-t border-white/10 pt-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2 text-white">
+<span class="material-symbols-outlined text-primary text-3xl">movie</span>
+<h2 class="text-white text-xl font-bold font-display">FrameStreams</h2>
+</div>
+<div class="flex gap-6 text-sm text-secondary-text-dark">
+<a class="hover:text-primary transition-colors" href="#">About Us</a>
+<a class="hover:text-primary transition-colors" href="#">Help Center</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="text-sm text-secondary-text-dark">
+                            © 2024 FrameStreams. All rights reserved.
+                        </div>
+</div>
+</footer>
+</div>
+</main>
+</div>
+</body></html>
